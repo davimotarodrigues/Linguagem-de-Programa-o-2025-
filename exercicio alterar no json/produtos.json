@@ -1,0 +1,17 @@
+[
+    {
+        "nome": "Produto A",
+        "preço": 150,
+        "quantidade": 10
+    },
+    {
+        "nome": "Produto B",
+        "preço": 389,
+        "quantidade": 5
+    },
+    {
+        "nome": "Produto C",
+        "preço": 200,
+        "quantidade": 7
+    }
+]
